@@ -25,15 +25,16 @@ Adds logging to order processing without modifying
 the original processor.
 
 ## Running
-Requirements:
+### Requirements
 
-- Java 21
-- Maven
+- Java 21 JDK
+- No separate Maven installation is needed; the Maven Wrapper downloads and runs Maven.
 
-Run:
+Run with the Maven wrapper:
 
-mvn clean compile
-mvn exec:java
+```sh
+./mvnw clean compile exec:java
+```
 
 ## Patterns demonstrated
 
