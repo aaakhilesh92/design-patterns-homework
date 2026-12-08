@@ -7,6 +7,6 @@ public class OnlineOrderFactory extends OrderFactory {
 
     @Override
     public Order createOrder(double price) {
-        return new Order(price, new PremiumDiscount());
+        return Order.builder(price, new PremiumDiscount(), "Online").build();
     }
 }

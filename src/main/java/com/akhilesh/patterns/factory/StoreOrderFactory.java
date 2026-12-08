@@ -6,6 +6,6 @@ import com.akhilesh.patterns.strategy.impl.RegularDiscount;
 public class StoreOrderFactory extends OrderFactory {
     @Override
     public Order createOrder(double price) {
-        return new Order(price, new RegularDiscount());
+        return Order.builder(price, new RegularDiscount(), "Store").build();
     }
 }

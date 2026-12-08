@@ -6,6 +6,11 @@ public class PremiumDiscount implements DiscountStrategy {
 
     @Override
     public double applyDiscount(double price) {
-        return price * 0.90;
+        return price * 0.80;
+    }
+
+    @Override
+    public String getDiscountType() {
+        return "Premium";
     }
 }
